@@ -2,8 +2,8 @@
 
 -[[Beings]]  
 -[[Concepts]]  
--[[General Histroy]]  
+-[General History](GeneralHistory)  
 -[[Groups]]  
--[[Important Items]]  
+-[Important Items](ImportantItems)  
 -[[Magic]]  
 -[[Places]]
