@@ -1,2 +1,2 @@
 # Chau  
-Goddess of Healing - Daughter of [[Saol]] and [[Svi]], Chau is also acting queen of the [[Fairies]]. [[Zieket]], the [Greater Demon](GreaterDemons) of Plague, believes there exists a rivalry between himself and Chau, however she just finds him to be a nuisance.
+[Goddess](Gods) of Healing - Daughter of [[Saol]] and [[Svi]], Chau is also acting queen of the [[Fairies]]. [[Zieket]], the [Greater Demon](GreaterDemons) of Plague, believes there exists a rivalry between himself and Chau, however she just finds him to be a nuisance.
