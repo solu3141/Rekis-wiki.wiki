@@ -1,5 +1,5 @@
 # Places  
--[[Rekis]]
+-[[Rekis]]  
 -[The Realm of the Gods](GodRealm)  
--[The Realm of the Demons](DemonRealm)
+-[The Realm of the Demons](DemonRealm)  
 -[[Talmhainn]]
