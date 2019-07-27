@@ -1,0 +1,2 @@
+# Doliae  
+[Demigoddess](Demigods) of Prophecy - She is the daughter of [[Svi]] and [[Gradi]]. Many of the original [[Gods]] and [Royal Demons](RoyalDemons) fear her ability of foresight as it reminds them of [Aika’s](Aika) control over time.
