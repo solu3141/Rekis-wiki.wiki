@@ -1,0 +1,2 @@
+# Astri  
+[Greater Demoness](GreaterDemons) of Lust - One of the [Seven Sins](SevenSins) and leader of the [[Succubi]] and [[Incubi]]. Her appearance is based on the preferences of the beholder. Along with [[Svi]], she is the mother of [[Julianna]] and [[Seraphim]].
