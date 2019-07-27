@@ -1,0 +1,2 @@
+# Enfaal  
+[Royal Demon](RoyalDemons) of the Forge and Armory - Son of [[Sonde]] and [[Ragras]], Enfaal is known for forging the ten [Enfaal Weapons](EnfaalWeapons). Beyond this Enfaal also forges less unique weapons for any who are willing to pay.
