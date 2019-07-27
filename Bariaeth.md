@@ -1,0 +1,2 @@
+# Bariaeth  
+[Greater Demon](GreaterDemons) of Wrath - One of the [Seven Sins](SevenSins) who leads no army as he has no need for one. He has been known to fight with the Royal Demons and Gods on seemingly even ground.
