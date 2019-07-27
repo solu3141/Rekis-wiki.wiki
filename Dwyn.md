@@ -1,0 +1,2 @@
+# Dwyn  
+[Greater Demoness](GreaterDemons) of Sloth - One of the [Seven Sins](SevenSins) who has stayed in the room of her birth for the almost entirety of her lifespan. She rarely wakes from her slumber and even more rarely leaves her birth room turned throne room.
