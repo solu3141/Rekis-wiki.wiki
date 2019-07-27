@@ -1,4 +1,4 @@
 # Groups  
--[Elf Sages](ElfSages)
+-[Elf Sages](ElfSages)  
 -[Magic Research Council](MagicResearchCouncil)  
 -[Seven Sins](SevenSins)
