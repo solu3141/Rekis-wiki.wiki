@@ -1,0 +1,2 @@
+# Kryg  
+[Royal Demon](RoyalDemons) of War - In terms of pure strength and skill in fighting with weapons or martial arts Kryg is at the pinnacle. This power does not leave him undefeatable. While he has strength and tactical knowledge, his abilities with the [elemental magics](Magic) are almost nonexistent sparing his mediocre control over [fire](FireMagic).
