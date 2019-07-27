@@ -1,3 +1,3 @@
 # Groups  
--[Magic Research Council](MagicResearchCouncil)
+-[Magic Research Council](MagicResearchCouncil)  
 -[Seven Sins](SevenSins)
