@@ -1,0 +1,2 @@
+# Seraphim "Phi"  
+[Demigoddess](Demigods) of the Mind - One of the younger [[Demigods]], and daughter of [[Svi]] and [[Astri]]. She is the twin sister of [[Julianna]]. She possesses great intelligence as well as telekinesis and skill with a hammer. She is very straight to the point in her way of speaking and acting, though she can be quite sarcastic. She has blue hair that contrasts the light purple of her sister’s.
