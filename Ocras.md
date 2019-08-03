@@ -1,0 +1,2 @@
+# Ocras  
+[Greater Demon](GreaterDemons) of Gluttony - One of the [Seven Sins](SevenSins) and leader of the [[Orcs]]. He is a large beast who has not moved from his throne throughout much of history. He commands his army from his chamber where he is fed almost constantly by his pages.
