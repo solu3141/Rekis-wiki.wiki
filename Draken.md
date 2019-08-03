@@ -1,0 +1,2 @@
+# Draken  
+The Draken are descendants of [[dragons]] who have evolved to become more humanoid. They are said to be the race that taught [fire magic](FireMagic) to the [High Elves](HighElves) in the distant past. They can withstand high temperatures and live on and around the volcano in [Tywod’s](Tywod) mountainous region.
