@@ -1,0 +1,2 @@
+# Misunne  
+[Greater Demon](GreaterDemons) of Envy - One of the [Seven Sins](SevenSins) who leads a group of [[Orcs]] and [[Imps]] that have broken from his brothers’ armies. He frequently plans revolts against the [Royal Demons](RoyalDemons) on a quest for power, yet he has not once bested them.
