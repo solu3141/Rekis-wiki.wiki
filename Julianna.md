@@ -1,0 +1,2 @@
+# Julianna "Juli"  
+[Greater Demoness](GreaterDemons) of the Body - One of the younger [Greater Demons](GreaterDemons), and the daughter of [[Svi]] and [[Astri]]. She is the twin sister of [[Seraphim]]. Unlike her sister, her intelligence is on par with that of an above average Human. Instead of the power of telekinesis she can shapeshift and has skills with dual-wielded knives. Her personality is lighter than that of her sister and her hair is a light purple that contrasts with the blue of her sister’s.
