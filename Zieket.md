@@ -1,0 +1,2 @@
+# Zieket  
+[Greater Demon](GreaterDemons) of Plague - Son of [[Dislie]] and [[Bariaeth]], Zieket is at odds with the Goddess [[Chau]], though, she finds Zieket to be nothing more than an inconvenience.
