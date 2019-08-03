@@ -1,0 +1,2 @@
+# Harpies  
+The Harpies are generally agreed to be the best in the arts out of all the races. Some believe their beautiful singing comes from their natural control over [wind magic](WindMagic). Their homeland is [[Rholio]], a grassy  mountainous region.
