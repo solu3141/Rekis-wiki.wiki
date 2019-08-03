@@ -1,0 +1,2 @@
+# Gradi  
+[Greater Demon](GreaterDemons) of Greed - One of the [Seven Sins](SevenSins) and leader of the [[Imps]]. He lives is a castle trimmed with gold and platinum, and decorated with the art of the most renowned [[Harpies]].
