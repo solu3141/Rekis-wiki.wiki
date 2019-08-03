@@ -3,6 +3,7 @@ The main intelligent beings of [[Rekis]], but not the only ones. Most are incapa
   
 -[Dark Elves](DarkElves)  
 -[[Draken]]  
+-[[Dwarves]]  
 -[[Fairies]]  
 -[[Harpies]]  
 -[High Elves](HighElves)  
