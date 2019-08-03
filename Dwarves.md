@@ -1,0 +1,2 @@
+# Dwarves  
+Dwarves are highly skilled in crafting of all kinds which has helped them survive in their cold environment and without the use of magic. Their homeland is [[Oeria]] a cold region to the north.
