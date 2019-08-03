@@ -1,0 +1,2 @@
+# Light Magic  
+## Healing Magic
