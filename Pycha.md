@@ -1,0 +1,2 @@
+# Pycha  
+[Greater Demoness](GreaterDemons) of Pride - One of the [Seven Sins](SevenSins) who, much like her brother [[Bariaeth]], does not rely on an army. She finds things done herself have the best results.
