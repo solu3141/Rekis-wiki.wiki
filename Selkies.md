@@ -1,0 +1,2 @@
+# Selkies  
+The Selkies are skilled swimmers when not in their more humanoid forms. When they are in their humanoid form their physical abilities are similar to those of a [[Humans]]. In recent times some have become quite skilled with [water magic](WaterMagic) through a friendship with the [High Elves](HighElves). Their homeland is [[Afonmor]], a river filled region in the Northwest.
