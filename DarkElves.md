@@ -3,4 +3,4 @@ The Dark Elves are agile with intelligence rivaling that of the [High Elves](Hig
   
 ## Notable Dark Elves  
   
--[Non-Elemental Sages](NonElementalSages)
+-[Non-Elemental Sages](ElfSages#non-elemental-sages)
