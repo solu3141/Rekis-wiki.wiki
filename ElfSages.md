@@ -1,4 +1,3 @@
 # Elf Sages  
-  
--[Elemental Sages](ElementalSages)  
--[Non-Elemental Sages](NonElementalSages)
+## Elemental Sages  
+## Non-Elemental Sages
